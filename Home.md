@@ -25,7 +25,7 @@ and solve complicated puzzles in this fantasy world full of great and amazing
 experiences.
 
 ##2) GAME MAP
-(pendent)
+
 
 ##3) ITEMS AND NPC'S
 >###Items:
