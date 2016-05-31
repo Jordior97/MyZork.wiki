@@ -71,6 +71,18 @@ AKA = This is the red gem. It allows you to control fire.
 Around this world we can find monsters and strange creatures to defeat,
 animals, inhabitants to interact with…
 
+> KARLA = she is the inkeeper. You can buy or sell items of you interact with her.
+
+> JIKKI = he is the goblin of the town.
+
+> SMUAG = it's a very powerful dragon which leaves underground.
+
+> SHOK'TAR = a magical totem which unique purpose is to keep the Rakdos tower safe.
+
+> SKELETONS = an horde of skeletons that attacks everyone who enters into the tower.
+
+> RAKDOS = the final boss. The lord of the despair and desolation that is has invaded this magical world.
+
 ##4) SPECIAL FEATURES
 >###Baxter and magical gems: 
 This magical staff will guide the player through the
@@ -78,16 +90,16 @@ whole game, giving him advices when help is required. But that’s not all, Baxt
 has powerful abilities and spells that the player can combine and use on certain occasions.
 The problem is it needs magical gems, so Simon has to find them in each
 different area.
-Each gemis unique and allows the player to use characteristic spells and
-abilities, and all of them are necessary to defeat Rakdos.
+Each gem is unique and allows the player to use characteristic spells and
+abilities, and all of them are necessary to come back to the real world.
 ###WormHole: 
-You have to think twice before dropping an item. Why? Because of the physical laws of this world, a wormhole is created when you drop items,making them appear into another room. If you want to keep your items safe, you have to put them into the trunk.
+You have to think twice before dropping an item. Why? Because of the physical laws of this world, a wormhole is created when you drop items, making them appear into another room. If you want to keep your items safe, you have to put them into the trunk.
 
 ##5) WIN/LOSE CONDITION
 >###Lose condition: 
 The player loses when his HP becomes 0 because of enemies attacks.
 ###Win condition: 
-The main goal of the game is to achieve all the magical stones to
-defeat Rakdos. That’s the only way to return to the real world, to WIN.
+The main goal of the game is to achieve all the magical stones and
+defeat Rakdos. That’s the only way to return to the real world.
 
 
